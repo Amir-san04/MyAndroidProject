@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/values/styles.xml  (или themes.xml — положи в тот файл, который уже есть) -->
+<resources>
+
+    <style name="Theme.IntentFilter" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="colorPrimary">#6750A4</item>
+        <item name="colorPrimaryDark">#4F378B</item>
+        <item name="colorAccent">#6750A4</item>
+        <item name="android:windowBackground">#F6F0FF</item>
+        <item name="android:statusBarColor">#4F378B</item>
+        <item name="android:navigationBarColor">#FFFBFE</item>
+    </style>
+
+</resources>

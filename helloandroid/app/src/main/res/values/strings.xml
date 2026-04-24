@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">HelloAndroid</string>
+    <string name="greetings">Привет!</string>
+    <string name="button">Добавить</string>
+    <string name="hint">Введите имя</string>
+    <string name="learning_text">%1$s учит Android!</string>
+    <string name="ok_pressed">Нажата кнопка ОК</string>
+    <string name="cancel_pressed">Нажата кнопка Cancel</string>
+    <string name="selected_item">Выбрано: %1$s</string>
+</resources>

@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F6F0FF"
+    android:fitsSystemWindows="true">
+
+
+    <!-- ================= ЭКРАН 1: Заметки ================= -->
+    <LinearLayout
+        android:id="@+id/layoutFilters"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:visibility="visible">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="#FFFBFE" android:elevation="4dp"
+            android:paddingStart="24dp" android:paddingEnd="24dp"
+            android:paddingTop="20dp" android:paddingBottom="16dp"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="📝 Заметки"
+                android:textSize="24sp" android:textStyle="bold" android:textColor="#1C1B1F"/>
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Создайте заметку с датой и временем"
+                android:textSize="14sp" android:textColor="#79747E" android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp" android:paddingEnd="16dp"
+            android:paddingTop="16dp">
+
+            <EditText
+                android:id="@+id/etNoteText"
+                android:layout_width="match_parent" android:layout_height="100dp"
+                android:hint="Введите текст заметки..."
+                android:textSize="15sp" android:padding="12dp"
+                android:gravity="top"
+                android:background="@drawable/input_bg"
+                android:textColor="#1C1B1F" android:textColorHint="#79747E"
+                android:inputType="textMultiLine"/>
+
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginTop="10dp">
+
+                <Button
+                    android:id="@+id/btnPickDate"
+                    android:layout_width="0dp" android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:text="📅 Дата"
+                    android:textSize="14sp" android:textColor="#6750A4"
+                    android:backgroundTint="#EADDFF"
+                    android:stateListAnimator="@null"/>
+
+                <Button
+                    android:id="@+id/btnPickTime"
+                    android:layout_width="0dp" android:layout_height="48dp"
+                    android:layout_weight="1" android:layout_marginStart="8dp"
+                    android:text="🕐 Время"
+                    android:textSize="14sp" android:textColor="#6750A4"
+                    android:backgroundTint="#EADDFF"
+                    android:stateListAnimator="@null"/>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvSelectedDateTime"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Дата и время не выбраны"
+                android:textSize="13sp" android:textColor="#79747E"
+                android:gravity="center" android:layout_marginTop="8dp"/>
+
+            <Button
+                android:id="@+id/btnSaveNote"
+                android:layout_width="match_parent" android:layout_height="52dp"
+                android:layout_marginTop="10dp"
+                android:text="💾 Сохранить заметку"
+                android:textSize="15sp" android:textColor="#FFFFFF"
+                android:backgroundTint="#6750A4"
+                android:stateListAnimator="@null"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Сохранённые заметки:"
+            android:textSize="14sp" android:textColor="#49454F"
+            android:paddingStart="16dp" android:paddingTop="12dp" android:paddingBottom="4dp"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvNotes"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:paddingBottom="72dp"
+            android:clipToPadding="false"/>
+
+    </LinearLayout>
+
+
+    <!-- ================= ЭКРАН 2: Список ================= -->
+    <LinearLayout
+        android:id="@+id/layoutExtras"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="#FFFBFE" android:elevation="4dp"
+            android:paddingStart="24dp" android:paddingEnd="24dp"
+            android:paddingTop="20dp" android:paddingBottom="16dp"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🎨 Список"
+                android:textSize="24sp" android:textStyle="bold" android:textColor="#1C1B1F"/>
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Элементы с цветом и размером шрифта"
+                android:textSize="14sp" android:textColor="#79747E" android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp" android:paddingEnd="16dp"
+            android:paddingTop="16dp">
+
+            <EditText
+                android:id="@+id/etListItemText"
+                android:layout_width="match_parent" android:layout_height="56dp"
+                android:hint="Введите текст элемента..."
+                android:textSize="15sp" android:paddingStart="12dp" android:paddingEnd="12dp"
+                android:background="@drawable/input_bg"
+                android:textColor="#1C1B1F" android:textColorHint="#79747E"
+                android:maxLines="1" android:inputType="text"/>
+
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Размер шрифта:"
+                android:textSize="13sp" android:textColor="#49454F"
+                android:layout_marginTop="10dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:layout_marginTop="4dp">
+
+                <SeekBar
+                    android:id="@+id/seekFontSize"
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:max="32"
+                    android:progress="8"
+                    android:progressTint="#6750A4"
+                    android:thumbTint="#6750A4"/>
+
+                <TextView
+                    android:id="@+id/tvFontSizeValue"
+                    android:layout_width="48dp" android:layout_height="wrap_content"
+                    android:text="20sp"
+                    android:textSize="13sp" android:textColor="#6750A4"
+                    android:gravity="center" android:layout_marginStart="8dp"/>
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Цвет текста:"
+                android:textSize="13sp" android:textColor="#49454F"
+                android:layout_marginTop="10dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginTop="6dp">
+
+                <View android:id="@+id/colorRed"
+                    android:layout_width="0dp" android:layout_height="36dp"
+                    android:layout_weight="1" android:background="#E53935"
+                    android:layout_marginEnd="4dp"/>
+                <View android:id="@+id/colorBlue"
+                    android:layout_width="0dp" android:layout_height="36dp"
+                    android:layout_weight="1" android:background="#1E88E5"
+                    android:layout_marginEnd="4dp"/>
+                <View android:id="@+id/colorGreen"
+                    android:layout_width="0dp" android:layout_height="36dp"
+                    android:layout_weight="1" android:background="#43A047"
+                    android:layout_marginEnd="4dp"/>
+                <View android:id="@+id/colorYellow"
+                    android:layout_width="0dp" android:layout_height="36dp"
+                    android:layout_weight="1" android:background="#FDD835"
+                    android:layout_marginEnd="4dp"/>
+                <View android:id="@+id/colorBlack"
+                    android:layout_width="0dp" android:layout_height="36dp"
+                    android:layout_weight="1" android:background="#212121"
+                    android:layout_marginEnd="4dp"/>
+                <View android:id="@+id/colorPurple"
+                    android:layout_width="0dp" android:layout_height="36dp"
+                    android:layout_weight="1" android:background="#9C27B0"
+                    android:layout_marginEnd="4dp"/>
+                <View android:id="@+id/colorOrange"
+                    android:layout_width="0dp" android:layout_height="36dp"
+                    android:layout_weight="1" android:background="#FF6F00"/>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvSelectedColor"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="● Выбран: Чёрный"
+                android:textSize="13sp" android:textColor="#212121"
+                android:layout_marginTop="6dp"/>
+
+            <Button
+                android:id="@+id/btnAddListItem"
+                android:layout_width="match_parent" android:layout_height="52dp"
+                android:layout_marginTop="10dp"
+                android:text="➕ Добавить в список"
+                android:textSize="15sp" android:textColor="#FFFFFF"
+                android:backgroundTint="#6750A4"
+                android:stateListAnimator="@null"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Список элементов:"
+            android:textSize="14sp" android:textColor="#49454F"
+            android:paddingStart="16dp" android:paddingTop="10dp" android:paddingBottom="4dp"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvListItems"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:paddingBottom="72dp"
+            android:clipToPadding="false"/>
+
+    </LinearLayout>
+
+
+    <!-- ================= ЭКРАН 3: Возврат результата ================= -->
+    <LinearLayout
+        android:id="@+id/layoutResult"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="#FFFBFE" android:elevation="4dp"
+            android:paddingStart="24dp" android:paddingEnd="24dp"
+            android:paddingTop="20dp" android:paddingBottom="16dp"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Возврат результата"
+                android:textSize="24sp" android:textStyle="bold" android:textColor="#1C1B1F"/>
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="ActivityResultLauncher"
+                android:textSize="14sp" android:textColor="#79747E" android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1" android:orientation="vertical"
+            android:gravity="center" android:paddingStart="24dp" android:paddingEnd="24dp"
+            android:paddingBottom="72dp">
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="↩️" android:textSize="64sp" android:gravity="center"
+                android:layout_marginBottom="20dp"/>
+            <Button
+                android:id="@+id/btnGetName"
+                android:layout_width="match_parent" android:layout_height="56dp"
+                android:text="Ввести имя" android:textSize="16sp"
+                android:textColor="#FFFFFF" android:backgroundTint="#6750A4"
+                android:stateListAnimator="@null"/>
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:background="@drawable/card_bg"
+                android:padding="20dp" android:layout_marginTop="20dp">
+                <TextView
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="РЕЗУЛЬТАТ" android:textSize="11sp" android:textColor="#79747E"
+                    android:textAllCaps="true" android:letterSpacing="0.08"/>
+                <TextView
+                    android:id="@+id/tvReturnedName"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Ещё не введено" android:textSize="20sp"
+                    android:textColor="#1C1B1F" android:layout_marginTop="6dp"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+
+    <!-- ================= ЭКРАН 4: Браузер ================= -->
+    <LinearLayout
+        android:id="@+id/layoutBrowser"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="#FFFBFE" android:elevation="4dp"
+            android:paddingStart="24dp" android:paddingEnd="24dp"
+            android:paddingTop="20dp" android:paddingBottom="16dp"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Открыть браузер"
+                android:textSize="24sp" android:textStyle="bold" android:textColor="#1C1B1F"/>
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Intent.ACTION_VIEW + Uri"
+                android:textSize="14sp" android:textColor="#79747E" android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1" android:orientation="vertical"
+            android:gravity="center" android:paddingStart="24dp" android:paddingEnd="24dp"
+            android:paddingBottom="72dp">
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🌐" android:textSize="72sp" android:gravity="center"
+                android:layout_marginBottom="20dp"/>
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="URL адрес" android:textSize="14sp" android:textColor="#49454F"
+                android:layout_marginBottom="6dp"/>
+            <EditText
+                android:id="@+id/etUrl"
+                android:layout_width="match_parent" android:layout_height="56dp"
+                android:hint="например: google.com"
+                android:textSize="16sp" android:paddingStart="16dp" android:paddingEnd="16dp"
+                android:background="@drawable/input_bg" android:inputType="textUri"
+                android:maxLines="1" android:textColor="#1C1B1F" android:textColorHint="#79747E"
+                android:imeOptions="actionGo"/>
+            <Button
+                android:id="@+id/btnOpenBrowser"
+                android:layout_width="match_parent" android:layout_height="56dp"
+                android:layout_marginTop="16dp"
+                android:text="Открыть в браузере" android:textSize="16sp"
+                android:textColor="#FFFFFF" android:backgroundTint="#6750A4"
+                android:stateListAnimator="@null"/>
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="💡 Задание 1: запускает браузер через ACTION_VIEW"
+                android:textSize="13sp" android:textColor="#79747E" android:gravity="center"
+                android:background="@drawable/card_bg" android:padding="16dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+
+    <!-- ================= ЭКРАН 5: Камера ================= -->
+    <LinearLayout
+        android:id="@+id/layoutCamera"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="#FFFBFE" android:elevation="4dp"
+            android:paddingStart="24dp" android:paddingEnd="24dp"
+            android:paddingTop="20dp" android:paddingBottom="16dp"
+            android:orientation="vertical">
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Камера"
+                android:textSize="24sp" android:textStyle="bold" android:textColor="#1C1B1F"/>
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="ACTION_IMAGE_CAPTURE → thumbnail"
+                android:textSize="14sp" android:textColor="#79747E" android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1" android:orientation="vertical"
+            android:gravity="center" android:paddingStart="24dp" android:paddingEnd="24dp"
+            android:paddingBottom="72dp">
+            <LinearLayout
+                android:layout_width="match_parent" android:layout_height="240dp"
+                android:orientation="vertical" android:gravity="center"
+                android:background="@drawable/card_bg" android:layout_marginBottom="24dp">
+                <ImageView
+                    android:id="@+id/ivPhoto"
+                    android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:scaleType="centerCrop" android:visibility="gone"/>
+                <TextView
+                    android:id="@+id/tvCameraHint"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="📷&#10;&#10;Фото появится здесь"
+                    android:textSize="16sp" android:textColor="#79747E"
+                    android:gravity="center" android:visibility="visible"/>
+            </LinearLayout>
+            <Button
+                android:id="@+id/btnOpenCamera"
+                android:layout_width="match_parent" android:layout_height="56dp"
+                android:text="Сделать снимок" android:textSize="16sp"
+                android:textColor="#FFFFFF" android:backgroundTint="#6750A4"
+                android:stateListAnimator="@null"/>
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="💡 Задание 4: запускает камеру и возвращает миниатюру"
+                android:textSize="13sp" android:textColor="#79747E" android:gravity="center"
+                android:background="@drawable/card_bg" android:padding="16dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+
+    <!-- ================= ЭКРАН 6: Ввод имени ================= -->
+    <LinearLayout
+        android:id="@+id/layoutNameInput"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:background="#F6F0FF"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:background="#FFFBFE" android:elevation="4dp"
+            android:paddingTop="8dp" android:paddingBottom="8dp"
+            android:paddingStart="4dp" android:paddingEnd="16dp">
+            <Button
+                android:id="@+id/btnNameCancel"
+                android:text="✕"
+                android:layout_width="48dp" android:layout_height="48dp"
+                android:textColor="#6750A4" android:backgroundTint="@android:color/transparent"
+                android:textSize="18sp" android:stateListAnimator="@null"/>
+            <TextView
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Введите имя"
+                android:textSize="20sp" android:textStyle="bold" android:textColor="#1C1B1F"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1" android:orientation="vertical"
+            android:gravity="center" android:paddingStart="24dp" android:paddingEnd="24dp">
+            <TextView
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="✏️" android:textSize="64sp" android:gravity="center"
+                android:layout_marginBottom="24dp"/>
+            <TextView
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Имя" android:textSize="14sp" android:textColor="#49454F"
+                android:layout_marginBottom="6dp"/>
+            <EditText
+                android:id="@+id/etNameInput"
+                android:layout_width="match_parent" android:layout_height="56dp"
+                android:hint="Введите ваше имя..."
+                android:textSize="16sp" android:paddingStart="16dp" android:paddingEnd="16dp"
+                android:background="@drawable/input_bg" android:inputType="textPersonName"
+                android:maxLines="1" android:textColor="#1C1B1F" android:textColorHint="#79747E"/>
+            <Button
+                android:id="@+id/btnNameOk"
+                android:layout_width="match_parent" android:layout_height="56dp"
+                android:layout_marginTop="20dp"
+                android:text="Подтвердить и вернуться" android:textSize="16sp"
+                android:textColor="#FFFFFF" android:backgroundTint="#6750A4"
+                android:stateListAnimator="@null"/>
+        </LinearLayout>
+    </LinearLayout>
+
+
+    <!-- ================= НИЖНЯЯ НАВИГАЦИЯ ================= -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="#FFFBFE"
+        android:elevation="8dp"
+        app:menu="@menu/bottom_nav_menu"
+        app:itemIconTint="#6750A4"
+        app:itemTextColor="#6750A4"
+        app:labelVisibilityMode="labeled"/>
+
+</FrameLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/menu/bottom_nav_menu.xml -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_second"
+        android:title="Добро пожаловать"
+        android:icon="@android:drawable/ic_menu_edit"/>
+
+    <item
+        android:id="@+id/menu_third"
+        android:title="Калькулятор"
+        android:icon="@android:drawable/ic_menu_manage"/>
+
+    <item
+        android:id="@+id/menu_fourth"
+        android:title="Список"
+        android:icon="@android:drawable/ic_menu_agenda"/>
+
+</menu>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/menu_filters"
+        android:title="Заметки"
+        android:icon="@android:drawable/ic_menu_edit"/>
+
+    <item android:id="@+id/menu_extras"
+        android:title="Список"
+        android:icon="@android:drawable/ic_menu_agenda"/>
+
+    <item android:id="@+id/menu_result"
+        android:title="Результат"
+        android:icon="@android:drawable/ic_menu_revert"/>
+
+    <item android:id="@+id/menu_browser"
+        android:title="Браузер"
+        android:icon="@android:drawable/ic_menu_myplaces"/>
+
+    <item android:id="@+id/menu_camera"
+        android:title="Камера"
+        android:icon="@android:drawable/ic_menu_camera"/>
+
+</menu>

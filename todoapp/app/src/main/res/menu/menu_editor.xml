@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Файл -->
+    <item
+        android:id="@+id/menu_file"
+        android:title="📄 Файл"
+        android:orderInCategory="1">
+        <menu>
+            <item android:id="@+id/menu_save"
+                android:title="💾 Сохранить"
+                android:orderInCategory="1"/>
+            <item android:id="@+id/menu_save_as"
+                android:title="💾 Сохранить как"
+                android:orderInCategory="2"/>
+            <item android:id="@+id/menu_exit"
+                android:title="🚪 Выход"
+                android:orderInCategory="3"/>
+        </menu>
+    </item>
+
+    <!-- Правка -->
+    <item
+        android:id="@+id/menu_edit"
+        android:title="✏️ Правка"
+        android:orderInCategory="2">
+        <menu>
+            <item android:id="@+id/menu_cut"
+                android:title="✂️ Вырезать"
+                android:orderInCategory="1"/>
+            <item android:id="@+id/menu_copy"
+                android:title="📋 Копировать"
+                android:orderInCategory="2"/>
+            <item android:id="@+id/menu_paste"
+                android:title="📌 Вставить"
+                android:orderInCategory="3"/>
+            <item android:id="@+id/menu_select_all"
+                android:title="☑️ Выделить всё"
+                android:orderInCategory="4"/>
+            <item android:id="@+id/menu_clear"
+                android:title="🗑️ Очистить"
+                android:orderInCategory="5"/>
+        </menu>
+    </item>
+
+    <!-- Формат -->
+    <item
+        android:id="@+id/menu_format"
+        android:title="🎨 Формат"
+        android:orderInCategory="3">
+        <menu>
+            <item android:id="@+id/menu_bold"
+                android:title="Ж Жирный"
+                android:orderInCategory="1"/>
+            <item android:id="@+id/menu_italic"
+                android:title="К Курсив"
+                android:orderInCategory="2"/>
+            <item android:id="@+id/menu_underline"
+                android:title="Ч Подчёркивание"
+                android:orderInCategory="3"/>
+            <item android:id="@+id/menu_color"
+                android:title="🎨 Цвет текста"
+                android:orderInCategory="4"/>
+            <item android:id="@+id/menu_align_left"
+                android:title="⬅ По левому краю"
+                android:orderInCategory="5"/>
+            <item android:id="@+id/menu_align_center"
+                android:title="↔ По центру"
+                android:orderInCategory="6"/>
+            <item android:id="@+id/menu_align_right"
+                android:title="➡ По правому краю"
+                android:orderInCategory="7"/>
+        </menu>
+    </item>
+
+</menu>

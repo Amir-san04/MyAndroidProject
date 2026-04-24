@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E0E0E0"
+    android:fitsSystemWindows="true">
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/toolbarCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardElevation="4dp"
+        app:cardCornerRadius="0dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="4dp"
+                android:background="#2B579A"/>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="48dp">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnBack"
+                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:text="← Назад"
+                    android:textColor="#2B579A"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnSave"
+                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_centerVertical="true"
+                    android:text="Сохранить"
+                    android:textColor="#2B579A"
+                    android:textStyle="bold"/>
+            </RelativeLayout>
+
+            <!-- Адаптивная панель инструментов -->
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="8dp">
+
+                <!-- Шрифт -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnBold"
+                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    android:layout_width="40dp" android:layout_height="40dp"
+                    android:padding="0dp" android:text="B"
+                    android:textSize="18sp" android:textStyle="bold"
+                    app:rippleColor="#2B579A"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnItalic"
+                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    android:layout_width="40dp" android:layout_height="40dp"
+                    android:padding="0dp" android:text="I"
+                    android:textSize="18sp" android:textStyle="italic"
+                    app:rippleColor="#2B579A"/>
+
+                <!-- Выравнивание -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnAlignLeft"
+                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    android:layout_width="40dp" android:layout_height="40dp"
+                    android:padding="0dp" android:text="L" android:textSize="16sp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnAlignCenter"
+                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    android:layout_width="40dp" android:layout_height="40dp"
+                    android:padding="0dp" android:text="C" android:textSize="16sp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnAlignRight"
+                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    android:layout_width="40dp" android:layout_height="40dp"
+                    android:padding="0dp" android:text="R" android:textSize="16sp"/>
+
+                <!-- Список / Ориентация -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnBulletList"
+                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    android:layout_width="40dp" android:layout_height="40dp"
+                    android:padding="0dp" android:text="•" android:textSize="20sp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnVerticalText"
+                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    android:layout_width="40dp" android:layout_height="40dp"
+                    android:padding="0dp" android:text="V" android:textSize="16sp"/>
+
+                <!-- Размер -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnDecreaseSize"
+                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    android:layout_width="40dp" android:layout_height="40dp"
+                    android:padding="0dp" android:text="A-" android:textSize="14sp"/>
+
+                <TextView
+                    android:id="@+id/tvSizeIndicator"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="14" android:textColor="#666666" android:textSize="12sp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnIncreaseSize"
+                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    android:layout_width="40dp" android:layout_height="40dp"
+                    android:padding="0dp" android:text="A+" android:textSize="16sp"/>
+
+                <!-- Цвета -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnColorBlack"
+                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    android:layout_width="32dp" android:layout_height="32dp"
+                    android:minWidth="0dp" android:padding="0dp"
+                    android:text="A" android:textColor="#1B1B1B"
+                    android:textStyle="bold" android:textSize="16sp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnRed"
+                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    android:layout_width="32dp" android:layout_height="32dp"
+                    android:minWidth="0dp" android:padding="0dp"
+                    android:text="A" android:textColor="#E53935"
+                    android:textStyle="bold" android:textSize="16sp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnBlue"
+                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    android:layout_width="32dp" android:layout_height="32dp"
+                    android:minWidth="0dp" android:padding="0dp"
+                    android:text="A" android:textColor="#2B579A"
+                    android:textStyle="bold" android:textSize="16sp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnGreen"
+                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    android:layout_width="32dp" android:layout_height="32dp"
+                    android:minWidth="0dp" android:padding="0dp"
+                    android:text="A" android:textColor="#2E7D32"
+                    android:textStyle="bold" android:textSize="16sp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnPurple"
+                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    android:layout_width="32dp" android:layout_height="32dp"
+                    android:minWidth="0dp" android:padding="0dp"
+                    android:text="A" android:textColor="#6A1B9A"
+                    android:textStyle="bold" android:textSize="16sp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnOrange"
+                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    android:layout_width="32dp" android:layout_height="32dp"
+                    android:minWidth="0dp" android:padding="0dp"
+                    android:text="A" android:textColor="#E65100"
+                    android:textStyle="bold" android:textSize="16sp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnClearFormat"
+                    style="@style/Widget.MaterialComponents.Button.TextButton"
+                    android:layout_width="wrap_content" android:layout_height="40dp"
+                    android:minWidth="0dp" android:text="Clear" android:textSize="12sp"/>
+
+                <androidx.constraintlayout.helper.widget.Flow
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:flow_wrapMode="aligned"
+                    app:flow_horizontalGap="4dp"
+                    app:flow_verticalGap="4dp"
+                    app:flow_horizontalStyle="packed"
+                    app:flow_horizontalBias="0"
+                    app:constraint_referenced_ids="btnBold,btnItalic,btnAlignLeft,btnAlignCenter,btnAlignRight,btnBulletList,btnVerticalText,btnDecreaseSize,tvSizeIndicator,btnIncreaseSize,btnColorBlack,btnRed,btnBlue,btnGreen,btnPurple,btnOrange,btnClearFormat"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"/>
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Белая страница -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/editorCard"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="12dp"
+        app:cardBackgroundColor="@android:color/white"
+        app:cardCornerRadius="2dp"
+        app:cardElevation="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbarCard">
+
+        <EditText
+            android:id="@+id/editor"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@null"
+            android:gravity="top|start"
+            android:hint="Начните писать здесь..."
+            android:padding="24dp"
+            android:lineSpacingExtra="4dp"
+            android:scrollbars="vertical"
+            android:inputType="textMultiLine"
+            android:overScrollMode="always"/>
+    </androidx.cardview.widget.CardView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

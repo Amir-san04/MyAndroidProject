@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/menu_save"
+        android:title="💾 Сохранить"
+        android:orderInCategory="1"/>
+
+    <item android:id="@+id/menu_save_as"
+        android:title="💾 Сохранить как"
+        android:orderInCategory="2"/>
+
+    <item android:id="@+id/menu_cut"
+        android:title="✂️ Вырезать"
+        android:orderInCategory="3"/>
+
+    <item android:id="@+id/menu_copy"
+        android:title="📋 Копировать"
+        android:orderInCategory="4"/>
+
+    <item android:id="@+id/menu_paste"
+        android:title="📌 Вставить"
+        android:orderInCategory="5"/>
+
+    <item android:id="@+id/menu_select_all"
+        android:title="☑️ Выделить всё"
+        android:orderInCategory="6"/>
+
+    <!-- Подменю: Формат -->
+    <item android:id="@+id/menu_format"
+        android:title="🎨 Формат"
+        android:orderInCategory="7">
+        <menu>
+            <item android:id="@+id/menu_bold"         android:title="Ж  Жирный"/>
+            <item android:id="@+id/menu_italic"       android:title="К  Курсив"/>
+            <item android:id="@+id/menu_align_left"   android:title="⬅ По левому краю"/>
+            <item android:id="@+id/menu_align_center" android:title="↔ По центру"/>
+            <item android:id="@+id/menu_align_right"  android:title="➡ По правому краю"/>
+        </menu>
+    </item>
+
+    <!-- Подменю: Цвет -->
+    <item android:id="@+id/menu_color"
+        android:title="🖌️ Цвет текста"
+        android:orderInCategory="8">
+        <menu>
+            <item android:id="@+id/menu_color_black"  android:title="⬛ Чёрный"/>
+            <item android:id="@+id/menu_color_red"    android:title="🟥 Красный"/>
+            <item android:id="@+id/menu_color_blue"   android:title="🟦 Синий"/>
+            <item android:id="@+id/menu_color_green"  android:title="🟩 Зелёный"/>
+            <item android:id="@+id/menu_color_purple" android:title="🟪 Фиолетовый"/>
+            <item android:id="@+id/menu_color_orange" android:title="🟧 Оранжевый"/>
+        </menu>
+    </item>
+
+    <!-- Подменю: Размер -->
+    <item android:id="@+id/menu_size"
+        android:title="📐 Размер шрифта"
+        android:orderInCategory="9">
+        <menu>
+            <item android:id="@+id/menu_size_xs"  android:title="А  Очень маленький (10sp)"/>
+            <item android:id="@+id/menu_size_s"   android:title="А  Маленький (12sp)"/>
+            <item android:id="@+id/menu_size_m"   android:title="А  Средний (14sp)"/>
+            <item android:id="@+id/menu_size_l"   android:title="А  Большой (18sp)"/>
+            <item android:id="@+id/menu_size_xl"  android:title="А  Очень большой (24sp)"/>
+            <item android:id="@+id/menu_size_xxl" android:title="А  Огромный (32sp)"/>
+        </menu>
+    </item>
+
+    <item android:id="@+id/menu_clear"
+        android:title="🗑️ Очистить текст"
+        android:orderInCategory="10"/>
+
+    <item android:id="@+id/menu_exit"
+        android:title="🚪 Выход"
+        android:orderInCategory="11"/>
+
+</menu>

@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/layout/activity_color.xml — ЗАДАНИЕ 3: выбор цвета -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F6F0FF"
+    android:fitsSystemWindows="true">
+
+    <!-- Шапка -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="#FFFBFE"
+        android:elevation="4dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:paddingStart="4dp"
+        android:paddingEnd="16dp">
+
+        <Button
+            android:id="@+id/btnBackColor"
+            android:text="✕"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:textColor="#6750A4"
+            android:backgroundTint="@android:color/transparent"
+            android:textSize="18sp"
+            android:stateListAnimator="@null"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Выберите цвет"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#1C1B1F"/>
+    </LinearLayout>
+
+    <!-- Контент -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🎨"
+            android:textSize="64sp"
+            android:gravity="center"
+            android:layout_marginBottom="24dp"/>
+
+        <Button
+            android:id="@+id/btnColorRed"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="Красный"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#E53935"
+            android:stateListAnimator="@null"/>
+
+        <Button
+            android:id="@+id/btnColorGreen"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="10dp"
+            android:text="Зелёный"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#43A047"
+            android:stateListAnimator="@null"/>
+
+        <Button
+            android:id="@+id/btnColorBlue"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="10dp"
+            android:text="Синий"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1E88E5"
+            android:stateListAnimator="@null"/>
+
+        <Button
+            android:id="@+id/btnColorPurple"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="10dp"
+            android:text="Фиолетовый"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#9C27B0"
+            android:stateListAnimator="@null"/>
+
+        <Button
+            android:id="@+id/btnColorOrange"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="10dp"
+            android:text="Оранжевый"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#FF6F00"
+            android:stateListAnimator="@null"/>
+
+        <Button
+            android:id="@+id/btnColorBlack"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="10dp"
+            android:text="Чёрный"
+            android:textSize="16sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#212121"
+            android:stateListAnimator="@null"/>
+
+    </LinearLayout>
+
+</LinearLayout>

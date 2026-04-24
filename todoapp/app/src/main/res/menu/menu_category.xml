@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_add_task"
+        android:title="➕ Добавить заметку"
+        android:orderInCategory="1"/>
+
+    <item
+        android:id="@+id/menu_show_extended"
+        android:title="📋 Расширенное меню"
+        android:orderInCategory="2"
+        android:checkable="true"
+        android:checked="false"/>
+
+    <group android:id="@+id/group_extended">
+        <item
+            android:id="@+id/menu_save"
+            android:title="💾 Сохранить"
+            android:orderInCategory="3"/>
+        <item
+            android:id="@+id/menu_copy"
+            android:title="📋 Копировать"
+            android:orderInCategory="4"/>
+        <item
+            android:id="@+id/menu_paste"
+            android:title="📌 Вставить"
+            android:orderInCategory="5"/>
+        <item
+            android:id="@+id/menu_cut"
+            android:title="✂️ Вырезать"
+            android:orderInCategory="6"/>
+        <item
+            android:id="@+id/menu_save_as"
+            android:title="💾 Сохранить как"
+            android:orderInCategory="7"/>
+    </group>
+
+    <item
+        android:id="@+id/menu_exit"
+        android:title="🚪 Выход"
+        android:orderInCategory="8"/>
+
+</menu>

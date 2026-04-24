@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Clicker</string>
+    <string name="click_me">Нажми меня</string>
+    <string name="decrease">Уменьшить (−1)</string>
+    <string name="reset">Сброс</string>
+    <string name="click_image">Или нажми на картинку:</string>
+</resources>

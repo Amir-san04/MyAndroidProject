@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/layout/activity_receiver.xml — ЗАДАНИЕ 2 -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F6F0FF"
+    android:fitsSystemWindows="true">
+
+    <!-- Шапка -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="#FFFBFE"
+        android:elevation="4dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:paddingStart="4dp"
+        android:paddingEnd="16dp">
+
+        <Button
+            android:id="@+id/btnBackReceiver"
+            android:text="‹ Назад"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:textColor="#6750A4"
+            android:backgroundTint="@android:color/transparent"
+            android:textSize="16sp"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:stateListAnimator="@null"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Получен текст"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#1C1B1F"/>
+    </LinearLayout>
+
+    <!-- Контент -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📨"
+            android:textSize="72sp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Карточка с полученным текстом -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_bg"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ПОЛУЧЕННЫЙ ТЕКСТ"
+                android:textSize="11sp"
+                android:textColor="#79747E"
+                android:textAllCaps="true"
+                android:letterSpacing="0.08"/>
+
+            <TextView
+                android:id="@+id/tvReceived"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="..."
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#6750A4"
+                android:layout_marginTop="8dp"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E7E0EC"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="12dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ACTION / TYPE"
+                android:textSize="11sp"
+                android:textColor="#79747E"
+                android:textAllCaps="true"/>
+
+            <TextView
+                android:id="@+id/tvReceiverAction"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="..."
+                android:textSize="12sp"
+                android:textColor="#49454F"
+                android:fontFamily="monospace"
+                android:layout_marginTop="4dp"/>
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="💡 Задание 2: ReceiverActivity отвечает на ACTION_SEND (поделиться текстом)"
+            android:textSize="13sp"
+            android:textColor="#79747E"
+            android:gravity="center"
+            android:background="@drawable/card_bg"
+            android:padding="16dp"/>
+    </LinearLayout>
+
+</LinearLayout>

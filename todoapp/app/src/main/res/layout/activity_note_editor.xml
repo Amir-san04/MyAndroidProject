@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background"
+    android:fitsSystemWindows="true">
+
+    <!-- Шапка -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/primary"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="8dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp">
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:text="‹"
+            android:textSize="24sp"
+            android:textColor="@color/on_primary"
+            android:backgroundTint="@android:color/transparent"
+            android:stateListAnimator="@null"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="✏️ Редактор заметки"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/on_primary"/>
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:text="💾 Сохранить"
+            android:textSize="13sp"
+            android:textColor="@color/primary"
+            android:backgroundTint="@color/accent"
+            android:stateListAnimator="@null"/>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Поле ввода -->
+            <EditText
+                android:id="@+id/etNoteText"
+                android:layout_width="match_parent"
+                android:layout_height="140dp"
+                android:hint="Введите текст заметки..."
+                android:gravity="top"
+                android:padding="12dp"
+                android:background="@color/surface"
+                android:textSize="16sp"
+                android:inputType="textMultiLine"/>
+
+            <!-- Дата и время -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Дата и время:"
+                android:textSize="13sp"
+                android:textColor="@color/text_secondary"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="6dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnPickDate"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:text="📅 Дата"
+                    android:textSize="14sp"
+                    android:textColor="@color/primary"
+                    android:backgroundTint="@color/accent"
+                    android:stateListAnimator="@null"
+                    android:layout_marginEnd="8dp"/>
+
+                <Button
+                    android:id="@+id/btnPickTime"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:text="🕐 Время"
+                    android:textSize="14sp"
+                    android:textColor="@color/primary"
+                    android:backgroundTint="@color/accent"
+                    android:stateListAnimator="@null"/>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvDateTime"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📅 не выбрана   🕐 не выбрано"
+                android:textSize="13sp"
+                android:textColor="@color/text_secondary"
+                android:gravity="center"
+                android:layout_marginTop="6dp"/>
+
+            <!-- Стиль шрифта -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Стиль и размер шрифта:"
+                android:textSize="13sp"
+                android:textColor="@color/text_secondary"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="6dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnBold"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_weight="1"
+                    android:text="Ж"
+                    android:textStyle="bold"
+                    android:textSize="20sp"
+                    android:textColor="@color/on_primary"
+                    android:backgroundTint="@color/primary"
+                    android:alpha="0.4"
+                    android:stateListAnimator="@null"
+                    android:layout_marginEnd="4dp"/>
+
+                <Button
+                    android:id="@+id/btnItalic"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_weight="1"
+                    android:text="К"
+                    android:textStyle="italic"
+                    android:textSize="20sp"
+                    android:textColor="@color/on_primary"
+                    android:backgroundTint="@color/primary"
+                    android:alpha="0.4"
+                    android:stateListAnimator="@null"
+                    android:layout_marginEnd="4dp"/>
+
+                <Button
+                    android:id="@+id/btnUnderline"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_weight="1"
+                    android:text="Ч̲"
+                    android:textSize="20sp"
+                    android:textColor="@color/on_primary"
+                    android:backgroundTint="@color/primary"
+                    android:alpha="0.4"
+                    android:stateListAnimator="@null"/>
+            </LinearLayout>
+
+            <!-- Размер шрифта -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="8dp">
+
+                <SeekBar
+                    android:id="@+id/seekSize"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:max="36"
+                    android:progress="4"
+                    android:progressTint="@color/primary"
+                    android:thumbTint="@color/primary"/>
+
+                <TextView
+                    android:id="@+id/tvSize"
+                    android:layout_width="52dp"
+                    android:layout_height="wrap_content"
+                    android:text="16sp"
+                    android:textSize="14sp"
+                    android:textColor="@color/primary"
+                    android:gravity="center"
+                    android:layout_marginStart="8dp"/>
+            </LinearLayout>
+
+            <!-- ===== ЦВЕТ ТЕКСТА — кнопка с долгим нажатием ===== -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Цвет текста:"
+                android:textSize="13sp"
+                android:textColor="@color/text_secondary"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="6dp"/>
+
+            <Button
+                android:id="@+id/btnColorPicker"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:text="🎨 Выбор цвета (долгое нажатие)"
+                android:textSize="14sp"
+                android:textColor="@color/on_primary"
+                android:backgroundTint="@color/primary"
+                android:stateListAnimator="@null"/>
+
+            <TextView
+                android:id="@+id/tvSelectedColor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="● Выбран: Чёрный"
+                android:textSize="13sp"
+                android:textColor="#1B1B1B"
+                android:layout_marginTop="4dp"/>
+
+            <!-- Выравнивание -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Выравнивание:"
+                android:textSize="13sp"
+                android:textColor="@color/text_secondary"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="6dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnAlignLeft"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:text="⬅"
+                    android:textSize="18sp"
+                    android:textColor="@color/on_primary"
+                    android:backgroundTint="@color/primary"
+                    android:stateListAnimator="@null"
+                    android:layout_marginEnd="4dp"/>
+
+                <Button
+                    android:id="@+id/btnAlignCenter"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:text="↔"
+                    android:textSize="18sp"
+                    android:textColor="@color/on_primary"
+                    android:backgroundTint="@color/primary"
+                    android:alpha="0.4"
+                    android:stateListAnimator="@null"
+                    android:layout_marginEnd="4dp"/>
+
+                <Button
+                    android:id="@+id/btnAlignRight"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:text="➡"
+                    android:textSize="18sp"
+                    android:textColor="@color/on_primary"
+                    android:backgroundTint="@color/primary"
+                    android:alpha="0.4"
+                    android:stateListAnimator="@null"/>
+            </LinearLayout>
+
+            <!-- Превью -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Предпросмотр:"
+                android:textSize="13sp"
+                android:textColor="@color/text_secondary"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="6dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/surface"
+                android:padding="16dp"
+                android:minHeight="80dp">
+
+                <TextView
+                    android:id="@+id/tvPreview"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Предпросмотр текста заметки"
+                    android:textSize="16sp"
+                    android:textColor="@color/text_primary"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
